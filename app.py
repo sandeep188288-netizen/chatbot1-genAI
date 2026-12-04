@@ -624,7 +624,15 @@ if prompt:
 
                 {styles[answer_style]}
 
-                Reply in the user's language.
+                Always respond in clear and simple English.
+
+                Use English as the default language.
+
+                Respond in Hindi or any other language only
+                when the user explicitly requests it.
+
+                Do not change the response language based on
+                previous conversation history or web search results.
 
                 Use tavily_search whenever available
                 for information requiring external knowledge.

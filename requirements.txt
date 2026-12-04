@@ -1,0 +1,12 @@
+groq
+rich
+python-dotenv
+langchain-groq
+langchain
+langchain-mistralai
+mistralai
+pydantic
+langchain-classic
+langchain-tavily
+langchain-core
+streamlit
